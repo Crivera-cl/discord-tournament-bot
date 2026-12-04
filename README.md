@@ -46,3 +46,4 @@ Automated Discord bot built with **Node.js** and **discord.js (v14)** to organiz
    ```bash
    node index.js
    ```
+> 💡 *Built to solve a real need for my gaming club—helping the club leader automate team registrations, run fair tournament brackets, and manage community announcements in Discord.*
